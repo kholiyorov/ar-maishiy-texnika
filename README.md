@@ -41,6 +41,14 @@ Ventilyator · Qahva mashinasi · Toster
 4. Telefonda **Google Play Services for AR** o'rnatilgan bo'lishi kerak
    ([ARCore qo'llab-quvvatlovchi qurilmalar ro'yxati](https://developers.google.com/ar/devices)).
 
+## Hujjatlar
+
+- [Hisobot](docs/AR_Texnika_Hisobot.docx) — texnologiyalar, arxitektura, funksiyalar, katalog
+- [Qadamma-qadam yo'riqnoma](docs/AR_Texnika_Yoriqnoma.docx) — APK ni olish, o'rnatish, foydalanish, skrinshotlar
+- [Video taqdimot ssenariysi](docs/AR_Texnika_Video_ssenariy.docx) — 2–3 daqiqalik video rejasi
+
+**APK ni to'g'ridan-to'g'ri yuklab olish:** https://github.com/kholiyorov/ar-maishiy-texnika/releases/latest/download/AR-Texnika.apk
+
 ## Loyiha tuzilishi
 
 ```
