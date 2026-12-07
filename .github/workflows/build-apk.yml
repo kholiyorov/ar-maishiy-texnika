@@ -1,0 +1,56 @@
+name: APK yig'ish
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Kodni yuklab olish
+        uses: actions/checkout@v4
+
+      - name: JDK 21 o'rnatish
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Gradle sozlash
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: APK yig'ish
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleRelease --stacktrace
+
+      - name: APK nomini o'zgartirish
+        run: |
+          mkdir -p out
+          cp app/build/outputs/apk/release/app-release.apk out/AR-Texnika.apk
+          ls -la out
+
+      - name: APK ni artefakt sifatida saqlash
+        uses: actions/upload-artifact@v4
+        with:
+          name: AR-Texnika-APK
+          path: out/AR-Texnika.apk
+
+      - name: Releases bo'limiga joylash
+        if: github.event_name != 'pull_request'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.${{ github.run_number }}
+          name: AR Texnika v1.0.${{ github.run_number }}
+          body: |
+            Avtomatik yig'ilgan APK. Telefoningizda **AR-Texnika.apk** faylini yuklab oling va o'rnating.
+            Talab: Android 7.0+ va Google Play Services for AR (ARCore) qo'llab-quvvatlanadigan qurilma.
+          files: out/AR-Texnika.apk
+          make_latest: true

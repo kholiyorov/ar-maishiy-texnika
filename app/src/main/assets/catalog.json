@@ -1,0 +1,110 @@
+[
+  {
+    "id": "muzlatgich",
+    "name": "Muzlatgich",
+    "category": "Oshxona",
+    "description": "Ikki kamerali, No Frost, 60x65x180 sm",
+    "width_cm": 60,
+    "height_cm": 180,
+    "depth_cm": 70
+  },
+  {
+    "id": "kir_yuvish",
+    "name": "Kir yuvish mashinasi",
+    "category": "Yuvish",
+    "description": "Old tomondan yuklanadigan, 7 kg, 60x60x85 sm",
+    "width_cm": 60,
+    "height_cm": 85,
+    "depth_cm": 65
+  },
+  {
+    "id": "televizor",
+    "name": "Televizor 55\"",
+    "category": "Elektronika",
+    "description": "55 dyuymli Smart TV tumbasi bilan",
+    "width_cm": 140,
+    "height_cm": 127,
+    "depth_cm": 40
+  },
+  {
+    "id": "mikrotolqinli",
+    "name": "Mikroto'lqinli pech",
+    "category": "Oshxona",
+    "description": "25 litr, 50x40x30 sm",
+    "width_cm": 50,
+    "height_cm": 31,
+    "depth_cm": 42
+  },
+  {
+    "id": "elektr_plita",
+    "name": "Elektr plita",
+    "category": "Oshxona",
+    "description": "4 konforkali, duxovkali, 60x60x85 sm",
+    "width_cm": 60,
+    "height_cm": 86,
+    "depth_cm": 66
+  },
+  {
+    "id": "konditsioner",
+    "name": "Kolonna konditsioner",
+    "category": "Iqlim",
+    "description": "Polga o'rnatiladigan, 24 000 BTU",
+    "width_cm": 50,
+    "height_cm": 175,
+    "depth_cm": 34
+  },
+  {
+    "id": "idish_yuvish",
+    "name": "Idish yuvish mashinasi",
+    "category": "Yuvish",
+    "description": "12 komplekt, 60x60x85 sm",
+    "width_cm": 60,
+    "height_cm": 85,
+    "depth_cm": 64
+  },
+  {
+    "id": "robot_changyutgich",
+    "name": "Robot changyutgich",
+    "category": "Tozalash",
+    "description": "Lazer navigatsiyali, Ø35 sm",
+    "width_cm": 36,
+    "height_cm": 12,
+    "depth_cm": 36
+  },
+  {
+    "id": "choynak",
+    "name": "Elektr choynak",
+    "category": "Kichik texnika",
+    "description": "1,7 litr, zanglamas po'lat",
+    "width_cm": 28,
+    "height_cm": 26,
+    "depth_cm": 19
+  },
+  {
+    "id": "ventilyator",
+    "name": "Ventilyator",
+    "category": "Iqlim",
+    "description": "Polda turuvchi, balandligi 1,4 m",
+    "width_cm": 45,
+    "height_cm": 142,
+    "depth_cm": 34
+  },
+  {
+    "id": "qahva_mashinasi",
+    "name": "Qahva mashinasi",
+    "category": "Kichik texnika",
+    "description": "Espresso, avtomatik",
+    "width_cm": 24,
+    "height_cm": 46,
+    "depth_cm": 40
+  },
+  {
+    "id": "toster",
+    "name": "Toster",
+    "category": "Kichik texnika",
+    "description": "2 bo'lakli, retro dizayn",
+    "width_cm": 29,
+    "height_cm": 19,
+    "depth_cm": 16
+  }
+]
